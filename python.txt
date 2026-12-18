@@ -1,0 +1,22 @@
+python3 -m venv .venv
+This creates a virtual enviroment named .venv inside folder
+
+source .venv/bin/activate
+PyJokes/
+│
+├── .venv/                 <-- Entire virtual environment
+│   ├── bin/               <-- Executables and activation scripts
+│   │   ├── python
+│   │   ├── pip
+│   │   └── activate
+│   │
+│   ├── lib/               <-- Installed Python packages
+│   │
+│   └── pyvenv.cfg         <-- Environment configuration
+│
+└── main.py
+
+
+
+
+python -m pip install pyjokes

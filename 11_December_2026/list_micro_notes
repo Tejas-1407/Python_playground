@@ -1,0 +1,25 @@
+print('''
+1. remove() removes the element by value returns none, and removes the first occurance\n
+2. pop() removes the last value by default, we can pop the element using the index, returns the popped element\n
+3. a = b is a reference object , same list \n
+4. b = a.copy() or b = list(a) or b = a[:] is a shallow copy\n
+5. del keyword deletes the element , by slicing or by indexing\n
+6. .sort() modifies the original list and returns none, so don't use the sort in the print argument directly\n
+7. .reverse() only reverses the list
+8. sorted(list) returns a new list, it doesn't modifies the original list, pass the list in the arguments\n
+9. only index() works , not find , find is only in the strings\n
+10. is not/is are use for reference level checking, for value level checking (diff adress same val) we use ==/!=\n
+11. list comprehenssion , conditional expression , 
+11A [expression1 if condition1 else expression2 if condition2 else expression3 for item in iterable]
+11B [expression for item in iterable if condition] basic comprehession
+11C [expression if condition else expression for item in iterable] ternary
+[for x in data if condition]    ->	Filter elements
+[x if condition else y	   ]    ->    Transform elements conditionally
+**Remember this distinction. It's extremely important.**\n
+In Python, there is no else if inside a conditional expression. Instead, you write another if after else.
+12. Flattening of matrix into list, [item for row in matrix for item in row]\n
+13.
+is ->	Object identity
+== ->	Value equality
+
+ ''')

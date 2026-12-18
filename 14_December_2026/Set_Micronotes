@@ -1,0 +1,32 @@
+print('''
+1. .add() for addition
+2. .update() to add multiple elements from an iterable set  
+3. .remove() throws the KeyError if not available, emotional
+4. .discard() silent, no error 🗿
+5. .pop() removes the random/arbitrary the element and retutns the element
+6. .clear() truncate
+7. A|B is Union, A&B is intersection, A^B is symmetric difference, A-B is difference
+9. A ^ B: Symmetric Difference means elements belonging to either set but not their intersection, Basically Unique elements only in one set
+10. A - B :remove elements of B from A
+12. or use symmetric_difference(),intersection(), union(), difference() function
+13. issubset() or a<=b, issuperset() or a >= b, isdisjoint() 
+14. again difference between a is b and a == b
+15. A in B vs A.issubset(B)  ?
+    - A in B asks: Is the entire set A an element inside B?
+    - A.issubset(B) asks: Are all elements of A present inside B?
+
+    - A < B     → proper subset (subset but not equal). 
+    - A >= B    → superset.
+    - A > B     → proper superset.
+
+16. sets have comprehesions too like lists
+17. remember for logic we use and, & is the bitwise operator not a logical operator
+    Operator |	Purpose
+    -------------------------------------------
+    and	     |   Logical AND
+    or	     |   Logical OR
+    &	     |   Set intersection / bitwise AND
+    |	     |   Set union / bitwise OR
+
+
+''')

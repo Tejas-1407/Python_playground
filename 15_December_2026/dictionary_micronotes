@@ -1,0 +1,58 @@
+print('''
+1.set cant have duplicate keys 
+2.keys must be hashable
+3.duplicate VALUES are allowed
+4.Missing key access gives key ERROR
+5.List as a key are not alllowed becuase lisets are mutable and unhashable
+6.keys must be hashabe
+7.tuples containing only hashable elements can be dictionary keys
+8.student["name"] 
+9. add elements by assignment or update() for multiple elements
+10. student["branch"] can retrieve value or gives KeyError if key is missing
+11. students.get("branch") Retrieves value or gives none as default if key is missng
+12. student.get("branch", "Not available") gives value or placeholder if missing
+13. get() does not modifies the dictionary only retrieves a value
+14. pop(key) removes the specified key value pair and returns the value only 
+15. popitem() removes the last inserted pair and returns the tuple key value pair
+16. del specified key , del student["age"]
+17. clear() removes eveything truncate, returns None
+18. dict comprehension :- {key : value for item in iterable} 
+19. students.keys() prints the keys in dictionary view objects not list , convert it into list
+20. students.values()-------------------------
+21. students.items() returns the dictionary view objects in the form of key-value tuple pairs
+22. iterating over dictionary 
+    for key in student
+        print(key)
+23. iterating over ditctionary items
+    for key, value in students.item()
+        print(key ":" value )
+24. result = list(zip(list1, list2)) , zip returns the class zip 😑, convert it into list, returns the list of tuples finally
+    result = {name:mark for name,mark in zip(names, marks)}
+    print(result)
+    Here:
+- zip(names, marks) produces pairs.
+- name, mark unpacks each pair.
+- name: mark creates a dictionary entry.
+
+25. nested dictionaries: 
+    result = {student:{"marks" : mark} for student,mark in zip(students, marks)}
+    print(result)
+26. Frequency counting 
+    get(key, default) method:
+    for word in words:
+        frequency[word] = frequency.get(word,0) + 1
+    print(frequency)
+
+    setdefault(word, default) method :
+    setdefault(word,0) if the key doesn't exist, it inserts the key with default value 
+    if the key already exists, it leaves it's existing value unchanged
+    frequency = {}
+
+    for word in words:
+        frequency.setdefault(word, 0)# works temporary at the first and then gets ignored
+        frequency[word] += 1
+
+    print(frequency) 
+
+
+''')
